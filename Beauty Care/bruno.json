@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "Beauty Care ",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}
