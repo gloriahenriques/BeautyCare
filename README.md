@@ -1,27 +1,13 @@
 # Loja de Beleza Distribuída 💄✨
 
-Mini-projeto académico que simula uma loja online de produtos de beleza, com arquitetura distribuída, APIs em Flask, gateway Nginx, observabilidade com Prometheus/Grafana e testes com Bruno.
-
+Mini-projeto académico em que no meu caso usei como se fosse uma loja de beleza, usando o Bruno e o Docker Compose.
 ---
 
 ## 🎯 Objetivo
 - Simular pedidos de produtos de beleza (orders)
 - Processar pagamentos (payments)
 - Enviar notificações (notifications)
-- Integrar observabilidade (Prometheus + Grafana)
 - Testar APIs com Bruno
-
----
-
-## 🧩 Arquitetura
-- **Orders**: registo de pedidos
-- **Payments**: processamento de pagamentos
-- **Notifications**: envio de notificações simuladas
-- **Gateway (Nginx)**: expõe os serviços via `/api/...`
-- **Prometheus**: recolhe métricas
-- **Grafana**: visualiza métricas em dashboards
-
----
 
 ## 📂 Estrutura de pastas
 mini-projeto/
@@ -37,9 +23,6 @@ mini-projeto/
 │ └── Dockerfile 
 ├── gateway/ 
 │ └── nginx.conf 
-├── observability/ 
-│ ├── prometheus.yml 
-│ └── grafana/ 
 └── bruno/ 
 └── (requests .bru)
 
